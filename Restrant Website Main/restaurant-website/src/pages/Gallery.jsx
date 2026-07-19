@@ -9,7 +9,7 @@ const Gallery = () => {
       <PageHero
         label="Gallery"
         heading="Moments at Savoria"
-        image="https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?auto=format&fit=crop&w=2400&q=85"
+        image="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=2400&q=85"
         imageAlt="Restaurant gallery"
       />
 

@@ -25,13 +25,13 @@ export const galleryImages = [
   },
   {
     id: 5,
-    src: 'https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?auto=format&fit=crop&w=900&q=85',
+    src: 'https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=900&q=85',
     alt: 'Intimate candlelit dining table',
     size: 'normal',
   },
   {
     id: 6,
-    src: 'https://images.unsplash.com/photo-1544025162-d76690b60944?auto=format&fit=crop&w=900&q=85',
+    src: 'https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85',
     alt: 'Premium wine pairing',
     size: 'wide',
   },

@@ -40,7 +40,7 @@ export const diningExperience = [
     id: 6,
     title: 'Premium Service',
     description: 'Discreet, intuitive hospitality. Our team anticipates every need before you even ask.',
-    image: 'https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?auto=format&fit=crop&w=900&q=85',
+    image: 'https://images.unsplash.com/photo-1560053608-13721e0d69e8?auto=format&fit=crop&w=900&q=85',
     icon: ConciergeBell,
   },
 ];

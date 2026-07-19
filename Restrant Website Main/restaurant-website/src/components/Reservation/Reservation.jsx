@@ -10,7 +10,7 @@ const Reservation = () => {
     >
       <div className="absolute inset-0 z-0">
         <img
-        src="https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?auto=format&fit=crop&w=2400&q=85"
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2400&q=85"
         alt="Restaurant ambiance"
         loading="lazy"
         className="w-full h-full object-cover opacity-30"
