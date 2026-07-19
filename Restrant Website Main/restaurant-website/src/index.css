@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #FFFFFF;
+  --color-cream: #FAFAFA;
+  --color-charcoal: #1A1A1A;
+  --color-gold: #C9A227;
+  --color-text: #4A4A4A;
+  --color-text-light: #8A8A8A;
+  --color-border: #E5E5E5;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+/* ── Luxury CTA Button ─────────────────────────────────────────── */
+.btn-luxury {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 32px;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  -webkit-user-select: none;
+  user-select: none;
+  transition:
+    background-color 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+    color 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+    border-color 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+    transform 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+    box-shadow 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* ── White variant (over dark backgrounds) ─────────────────────── */
+.btn-luxury--white {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.btn-luxury--white:hover {
+  background-color: #FFFFFF;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(255, 255, 255, 0.12);
+}
+
+.btn-luxury--white:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.08);
+  transition-duration: 0.1s;
+}
+
+.btn-luxury--white:focus-visible {
+  box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.6), 0 0 0 5px rgba(255, 255, 255, 0.9);
+}
+
+/* ── Charcoal variant (over light backgrounds) ─────────────────── */
+.btn-luxury--charcoal {
+  color: #222222;
+  border-color: #222222;
+}
+
+.btn-luxury--charcoal:hover {
+  background-color: #222222;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.btn-luxury--charcoal:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition-duration: 0.1s;
+}
+
+.btn-luxury--charcoal:focus-visible {
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.8), 0 0 0 5px rgba(34, 34, 34, 0.6);
+}
+
+/* ── Gold variant (mobile menu / accent) ───────────────────────── */
+.btn-luxury--gold {
+  color: #FFFFFF;
+  border-color: #C9A227;
+  background-color: #C9A227;
+}
+
+.btn-luxury--gold:hover {
+  background-color: #b8921f;
+  border-color: #b8921f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201, 162, 39, 0.25);
+}
+
+.btn-luxury--gold:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(201, 162, 39, 0.15);
+  transition-duration: 0.1s;
+}
+
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
